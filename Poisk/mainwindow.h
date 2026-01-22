@@ -22,14 +22,11 @@ public:
 
 private slots:
     void on_lineEdit_textEdited(const QString &arg1);
-
-    void on_pushButton_clicked();
-
-    void on_pushButton_2_clicked();
     void DB_connect(bool status);
     void allResults(QList <QString> word, QList <int> freq, QList <QString> name);
     void requestResult(QMap<QString, int> all);
-
+    void on_pushButton_search_clicked();
+    void on_pushButton_clear_clicked();
 private:
     Ui::MainWindow *ui;
     BD *database;
